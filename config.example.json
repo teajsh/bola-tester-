@@ -1,0 +1,20 @@
+{
+  "base_url": "https://api.example.com",
+  "endpoint_template": "/api/v1/users/{id}/profile",
+  "id_range": [1, 20],
+  "method": "GET",
+  "success_status_codes": [200],
+  "rate_limit_delay": 0.3,
+  "sessions": [
+    {
+      "name": "userA",
+      "headers": { "Authorization": "Bearer TOKEN_A" },
+      "owned_ids": [1, 2, 3]
+    },
+    {
+      "name": "userB",
+      "headers": { "Authorization": "Bearer TOKEN_B" },
+      "owned_ids": [4, 5, 6]
+    }
+  ]
+}
